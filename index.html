@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
@@ -8,7 +8,24 @@
   <title>todo List</title>
 </head>
 <body>
-  
+  <main>
+    <!-- start of task form -->
+    <section class="bg-blue-200">
+    <form id="task-form" class="bg-gray-300 flex flex-col gap-4 p-4 shadow">
+      <input type="text" name="title" placeholder="Title" class="input w-full">
+      <textarea name="description" placeholder="Description" class="textarea resize-none w-full"></textarea>
+      <div id="messages-container" class="flex flex-col gap-1"></div>
+      <button class="btn btn-success">Create</button>
+    </form>
+    </section>
+    <!-- end of task form -->
+    <!-- start of tasks list -->
+    <section>
+      <!-- <div id="empty-task"></div> -->
+       <!-- <div id="task-list"></div> -->
+    </section>
+    <!-- end of task lists -->
+  </main>
   <script type="module" src="./src/main.ts"></script>
 </body>
 </html>
