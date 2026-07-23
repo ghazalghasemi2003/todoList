@@ -61,6 +61,7 @@ export async function initialTaskList(){
                 completedButton.addEventListener("click",async (ev)=>{
                     const target = ev.currentTarget as HTMLButtonElement
                     await updateList(target.value)
+                    removeTaskMessages("messages-container")
                     initialTaskList()
                 })
                 const singleTask = await getTask(completedButton.value)
