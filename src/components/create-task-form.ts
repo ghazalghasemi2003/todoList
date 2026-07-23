@@ -1,8 +1,9 @@
-import { createTask } from "../api/task-api"
+import { createTask, getTasks } from "../api/task-api"
 import { displayTaskMessages } from "../lib/display-task-messages"
 import { removeTaskMessages } from "../lib/remove-task-messages"
 import { zodErrorPrettier } from "../lib/zod-error-prettier"
 import { createTaskSchema } from "../validation/task-schema"
+import { initialTaskList } from "./task-list"
 
 const form = document.querySelector<HTMLFormElement>("#task-form")
 
@@ -17,10 +18,11 @@ export function initialCreateTaskForm(){
             displayTaskMessages("error","messages-container",...errors)
         }else{
             await createTask(validation.data)
-            console.log(validation.data);
+            // console.log(validation.data);
             removeTaskMessages("messages-container")
             displayTaskMessages("success","messages-container","task created successfully")
             target.reset()
+            initialTaskList()
         }
         
     })
