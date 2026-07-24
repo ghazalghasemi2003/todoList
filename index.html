@@ -1,30 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="./src/style.css">
-  <title>todo List</title>
-</head>
-<body>
-  <main class="max-w-280 mx-auto">
-    <!-- start of task form -->
-    <section class="bg-blue-200">
-    <form id="task-form" class="bg-gray-300 flex flex-col gap-4 p-4 shadow">
-      <input type="text" name="title" placeholder="Title" class="input w-full">
-      <textarea name="description" placeholder="Description" class="textarea resize-none w-full"></textarea>
-      <div id="messages-container" class="flex flex-col gap-1"></div>
-      <button class="btn btn-success">Create</button>
-    </form>
-    </section>
-    <!-- end of task form -->
-    <!-- start of tasks list -->
-    <section>
-       <div id="task-list" class="grid grid-cols-1 gap-3 p-3 md:grid-cols-2 lg:grid-cols-3 *:p-2"></div>
-    </section>
-    <!-- end of task lists -->
-  </main>
-  <script type="module" src="./src/main.ts"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>todo List</title>
+  </head>
+  <body>
+    <main class="max-w-280 mx-auto">
+      <!-- start of task form -->
+      <section class="bg-blue-200">
+        <form id="task-form" class="bg-gray-300 flex flex-col gap-4 p-4 shadow">
+          <input
+            type="text"
+            name="title"
+            placeholder="Title"
+            class="input w-full"
+          />
+          <textarea
+            name="description"
+            placeholder="Description"
+            class="textarea resize-none w-full"
+          ></textarea>
+          <div id="messages-container" class="flex flex-col gap-1"></div>
+          <button class="btn btn-success">Create</button>
+        </form>
+      </section>
+      <!-- end of task form -->
+      <!-- start of tasks list -->
+      <section>
+        <div
+          id="task-list"
+          class="grid grid-cols-1 gap-3 p-3 md:grid-cols-2 lg:grid-cols-3 *:p-2"
+        ></div>
+      </section>
+      <!-- end of task lists -->
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
 </html>

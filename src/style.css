@@ -2,30 +2,31 @@
 @plugin "daisyui";
 
 @font-face {
-    font-family: "shabnam";
-    src: url("../fonts/Shabnam-FD.woff") format("woff");
-    font-style: normal;
-    font-weight: 400;
+  font-family: "shabnam";
+  src: url("../fonts/Shabnam-FD.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
 }
 @font-face {
-    font-family: "shabnam";
-    src: url("../fonts/Shabnam-Medium-FD.woff") format("woff");
-    font-style: normal;
-    font-weight: 500;
+  font-family: "shabnam";
+  src: url("../fonts/Shabnam-Medium-FD.woff") format("woff");
+  font-style: normal;
+  font-weight: 500;
 }
 @font-face {
-    font-family: "shabnam";
-    src: url("../fonts/Shabnam-Bold-FD.woff") format("woff");
-    font-style: normal;
-    font-weight: 700;
+  font-family: "shabnam";
+  src: url("../fonts/Shabnam-Bold-FD.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
 }
 
-@theme{
-    --font-shabnam: "shabnam"
+@theme {
+  --font-shabnam: "shabnam";
 }
 
-@layer base{
-    html,body{
-        font-family: var(--font-shabnam);
-    }
+@layer base {
+  html,
+  body {
+    font-family: var(--font-shabnam);
+  }
 }
